@@ -1,0 +1,12 @@
+{
+  "domain": "spotlo",
+  "name": "Spotlo",
+  "codeowners": ["@danstepanek"],
+  "config_flow": true,
+  "documentation": "https://github.com/pronemosro/spotlo-homeassistant",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/pronemosro/spotlo-homeassistant/issues",
+  "requirements": [],
+  "version": "0.3.1"
+}

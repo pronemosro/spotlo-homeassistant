@@ -1,0 +1,52 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Spotlo",
+        "description": "Create an API key in the Spotlo app under Settings, API keys.",
+        "data": { "url": "Server URL", "api_key": "API key" }
+      },
+      "site": {
+        "title": "Site",
+        "data": { "site": "Site" }
+      },
+      "reauth_confirm": {
+        "title": "API key no longer valid",
+        "data": { "api_key": "New API key" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the server.",
+      "invalid_auth": "The API key is not valid.",
+      "rate_limited": "The key has used up its daily request limit. Try again after midnight.",
+      "no_sites": "The account has no sites."
+    },
+    "abort": {
+      "already_configured": "This site is already set up.",
+      "reauth_successful": "API key updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "price_now": { "name": "Price now" },
+      "price_min_today": { "name": "Lowest price today" },
+      "price_max_today": { "name": "Highest price today" },
+      "price_rank_today": { "name": "Price rank today" },
+      "cheapest_window_start": { "name": "Cheapest window start" },
+      "cheapest_window_price": { "name": "Cheapest window price" },
+      "feed_in_price_now": { "name": "Feed-in price now" },
+      "next_sell_window_start": { "name": "Next sell window start" },
+      "forecast_day_1": { "name": "Forecast price tomorrow" },
+      "forecast_day_2": { "name": "Forecast price in 2 days" },
+      "forecast_day_3": { "name": "Forecast price in 3 days" },
+      "forecast_day_4": { "name": "Forecast price in 4 days" },
+      "forecast_day_5": { "name": "Forecast price in 5 days" },
+      "forecast_day_6": { "name": "Forecast price in 6 days" },
+      "forecast_day_7": { "name": "Forecast price in 7 days" }
+    },
+    "binary_sensor": {
+      "tomorrow_available": { "name": "Tomorrow available" },
+      "sell_now": { "name": "Sell now" }
+    }
+  }
+}

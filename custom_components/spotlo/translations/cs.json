@@ -1,0 +1,52 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Spotlo",
+        "description": "API klíč vytvoříš v aplikaci Spotlo v Nastavení, API klíče.",
+        "data": { "url": "Adresa serveru", "api_key": "API klíč" }
+      },
+      "site": {
+        "title": "Místo",
+        "data": { "site": "Místo" }
+      },
+      "reauth_confirm": {
+        "title": "API klíč už neplatí",
+        "data": { "api_key": "Nový API klíč" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nepodařilo se připojit k serveru.",
+      "invalid_auth": "API klíč není platný.",
+      "rate_limited": "Klíč vyčerpal denní limit dotazů. Zkus to po půlnoci.",
+      "no_sites": "Účet nemá žádné místo."
+    },
+    "abort": {
+      "already_configured": "Toto místo je už nastavené.",
+      "reauth_successful": "API klíč je aktualizovaný."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "price_now": { "name": "Cena teď" },
+      "price_min_today": { "name": "Nejnižší cena dnes" },
+      "price_max_today": { "name": "Nejvyšší cena dnes" },
+      "price_rank_today": { "name": "Pořadí ceny dnes" },
+      "cheapest_window_start": { "name": "Začátek nejlevnějšího okna" },
+      "cheapest_window_price": { "name": "Cena nejlevnějšího okna" },
+      "feed_in_price_now": { "name": "Výkupní cena teď" },
+      "next_sell_window_start": { "name": "Začátek dalšího okna prodeje" },
+      "forecast_day_1": { "name": "Předpověď ceny zítra" },
+      "forecast_day_2": { "name": "Předpověď ceny pozítří" },
+      "forecast_day_3": { "name": "Předpověď ceny za 3 dní" },
+      "forecast_day_4": { "name": "Předpověď ceny za 4 dní" },
+      "forecast_day_5": { "name": "Předpověď ceny za 5 dní" },
+      "forecast_day_6": { "name": "Předpověď ceny za 6 dní" },
+      "forecast_day_7": { "name": "Předpověď ceny za 7 dní" }
+    },
+    "binary_sensor": {
+      "tomorrow_available": { "name": "Zítřek k dispozici" },
+      "sell_now": { "name": "Teď prodávej" }
+    }
+  }
+}
