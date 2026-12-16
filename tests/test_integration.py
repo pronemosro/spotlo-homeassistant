@@ -170,6 +170,16 @@ async def test_sell_entities_follow_the_best_hours(
     assert hass.states.get(SELL[1]).state == "unknown"
 
 
+async def test_feed_in_price_exposes_sell_intervals(
+    hass, aioclient_mock, enable_custom_integrations, freezer
+):
+    freezer.move_to("2026-12-10T08:30:00+00:00")
+    await setup(hass, aioclient_mock, json=selling(dt_util.utcnow(), price=3))
+    intervals = hass.states.get(SELL[0]).attributes["intervals"]
+    assert [i["price"] for i in intervals] == [3, 2, 1, 0, -1, -2]
+    assert set(intervals[0]) == {"start", "end", "price"}
+
+
 async def test_sell_entities_are_unavailable_without_a_price_for_now(
     hass, aioclient_mock, enable_custom_integrations, freezer
 ):

@@ -41,7 +41,7 @@ Tyto entity vzniknou jen u místa, které má v aplikaci zapnutý prodej (výkup
 
 | Entita | Co ukazuje |
 |---|---|
-| Výkupní cena teď | Kč/kWh: spotová cena mínus tvoje srážka, bez DPH a distribuce, stejná jako na obrazovce Prodej |
+| Výkupní cena teď | Kč/kWh: spotová cena mínus tvoje srážka, bez DPH a distribuce, stejná jako na obrazovce Prodej; v atributu `intervals` jsou všechny známé intervaly (`start`, `end`, `price`), neukládá se do historie |
 | Teď prodávej | zapnuto, když běží jedna ze 3 nejlepších hodin dne podle serveru (stejné jako v aplikaci) a výkupní cena je kladná |
 | Začátek dalšího okna prodeje | čas, kdy „Teď prodávej“ příště zapne: kladná výkupní cena uvnitř nejlepších hodin, navazující intervaly jsou jedno okno; bez takového okna „neznámý“ |
 
