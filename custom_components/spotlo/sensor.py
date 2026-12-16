@@ -108,7 +108,7 @@ async def async_setup_entry(
 
 class SpotloSensor(SpotloEntity, SensorEntity):
     entity_description: SpotloSensorDescription
-    # Intervals live in the state attributes of the price sensor only, never in the recorder.
+    # Intervals live in the state attributes of the price sensors only, never in the recorder.
     _unrecorded_attributes = frozenset({"intervals"})
 
     def __init__(
@@ -124,12 +124,12 @@ class SpotloSensor(SpotloEntity, SensorEntity):
 
     @property
     def extra_state_attributes(self) -> dict[str, Any] | None:
-        if self.entity_description.key != "price_now":
+        if self.entity_description.key not in ("price_now", "feed_in_price_now"):
             return None
         return {
             "intervals": [
                 {"start": i.start.isoformat(), "end": i.end.isoformat(), "price": i.price}
-                for i in self.coordinator.data.intervals
+                for i in getattr(self.coordinator.data, "sell" if self._series == "sell" else "intervals")
             ]
         }
 
